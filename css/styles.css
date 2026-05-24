@@ -1,0 +1,120 @@
+/* ============================================
+   DISC App - Carnes Selectas Nayarit
+   ============================================ */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Playfair+Display:wght@400;600;700&family=DM+Mono:wght@400;500&display=swap');
+
+:root {
+  --bg: #FFFFFF;
+  --bg-card: #f8f8f7;
+  --bg-input: #f4f3f1;
+  --text: #1a1a1a;
+  --text-muted: #666;
+  --text-hint: #777;
+  --border: #e8e6e0;
+  --border-strong: #d5d3cc;
+  --accent: #E05A00;
+  --accent-light: rgba(255,107,0,0.1);
+  --accent-glow: rgba(255,107,0,0.3);
+  --danger: #E8593C;
+  --disc-d: #E8593C;
+  --disc-i: #1D9E75;
+  --disc-s: #2E78C2;
+  --disc-c: #6B5CC7;
+  --radius: 12px;
+  --radius-lg: 16px;
+  --font: 'DM Sans', sans-serif;
+  --font-display: 'Playfair Display', serif;
+  --font-mono: 'DM Mono', monospace;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: var(--font); background: var(--bg); color: var(--text); -webkit-font-smoothing: antialiased; }
+
+/* ── Layout ── */
+.shell { min-height: 100vh; padding: 0 16px; position: relative; }
+.container { max-width: 680px; margin: 0 auto; padding: 24px 0 40px; }
+.center-v { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 85vh; }
+
+/* ── Cards ── */
+.card { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px 16px; margin-bottom: 6px; }
+.card-glass { background: rgba(255,255,255,0.88); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(0,0,0,0.06); border-radius: var(--radius-lg); box-shadow: 0 8px 32px rgba(0,0,0,0.06); }
+.card-glass-subtle { background: rgba(255,255,255,0.7); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border: 1px solid rgba(0,0,0,0.04); border-radius: var(--radius-lg); box-shadow: 0 4px 20px rgba(0,0,0,0.03); }
+.card-accent { border-radius: var(--radius-lg); padding: 20px 18px; margin-bottom: 16px; }
+
+/* ── Buttons ── */
+.btn { padding: 12px 24px; font-size: 14px; font-weight: 600; font-family: var(--font); border: none; border-radius: 10px; cursor: pointer; transition: all 0.15s ease; }
+.btn:active { transform: scale(0.98); }
+.btn-primary { background: var(--accent); color: #fff; }
+.btn-primary:hover { background: #e86200; box-shadow: 0 4px 20px var(--accent-glow); }
+.btn-primary:disabled { opacity: 0.3; cursor: default; }
+.btn-secondary { background: var(--bg-input); color: var(--text); border: 1px solid var(--border-strong); font-weight: 500; }
+.btn-secondary:hover { background: var(--border); }
+.btn-back { background: none; border: none; color: var(--text-hint); font-size: 13px; cursor: pointer; font-family: var(--font); padding: 8px 0; }
+.btn-arrow { background: none; border: none; cursor: pointer; font-size: 10px; color: #aaa; padding: 2px 6px; line-height: 1; }
+.btn-full { width: 100%; }
+
+/* ── Inputs ── */
+.input { width: 100%; padding: 14px 18px; font-size: 15px; font-family: var(--font); background: var(--bg-input); border: 1px solid var(--border-strong); border-radius: var(--radius); color: var(--text); outline: none; transition: border 0.2s; }
+.input:focus { border-color: var(--accent); }
+.input::placeholder { color: #aaa; }
+.input-key { text-align: center; font-size: 22px; font-family: var(--font-mono); letter-spacing: 6px; }
+.input-pin { text-align: center; font-size: 18px; letter-spacing: 4px; }
+
+/* ── Typography ── */
+.title { font-family: var(--font-display); font-weight: 700; }
+.label-sm { font-size: 12px; text-transform: uppercase; letter-spacing: 2px; opacity: 0.35; }
+.label-xs { font-size: 11px; text-transform: uppercase; letter-spacing: 3px; opacity: 0.4; }
+.text-accent { color: var(--accent); }
+.text-muted { color: var(--text-muted); }
+.text-hint { opacity: 0.35; }
+.text-danger { color: var(--danger); }
+
+/* ── Progress bar ── */
+.progress-track { height: 3px; border-radius: 2px; background: var(--bg-input); margin-bottom: 24px; }
+.progress-fill { height: 100%; background: var(--accent); border-radius: 2px; transition: width 0.4s ease; }
+
+/* ── Bar mini ── */
+.bar-track { height: 6px; border-radius: 3px; background: #f0efed; overflow: hidden; }
+.bar-fill { height: 100%; border-radius: 3px; transition: width 0.6s ease; }
+
+/* ── Animations ── */
+@keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+.fade-in { animation: fadeIn 0.4s ease; }
+.fade-in-slow { animation: fadeIn 0.6s ease; }
+
+/* ── Gradient text ── */
+.gradient-text { background: linear-gradient(135deg, #1a1a1a, var(--accent)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+
+/* ── Dots navigation ── */
+.dot { height: 8px; border-radius: 4px; transition: all 0.3s ease; cursor: pointer; }
+.dot-active { width: 24px; background: var(--accent); }
+.dot-inactive { width: 8px; background: #eae8e3; }
+
+/* ── Landing canvas ── */
+.landing-canvas { position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 1; pointer-events: none; }
+.landing-content { position: relative; z-index: 2; display: flex; flex-direction: column; align-items: center; width: 100%; }
+
+/* ── Question cards ── */
+.q-option { display: flex; align-items: center; gap: 10px; padding: 12px 14px; border: 1px solid var(--border); border-radius: var(--radius); cursor: grab; user-select: none; transition: box-shadow 0.15s; }
+.q-option:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.04); }
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-thumb { background: var(--border-strong); border-radius: 2px; }
+
+/* ── Responsive ── */
+@media (max-width: 500px) {
+  .container { padding: 16px 0 32px; }
+  .card-glass, .card-glass-subtle { padding: 16px 18px; }
+}
+
+/* ── Leader guide section ── */
+.guide-tip { font-size: 12px; line-height: 1.7; opacity: 0.65; padding: 4px 0; border-bottom: 1px solid #f0efed; }
+.guide-tip:last-child { border-bottom: none; }
+
+/* ── Candidate key display ── */
+.key-display { font-size: 16px; font-weight: 700; font-family: var(--font-mono); letter-spacing: 3px; color: var(--accent); }
+
+/* ── Status badges ── */
+.badge-pending { background: #fef3c7; color: #92400e; padding: 2px 8px; border-radius: 6px; font-size: 11px; font-weight: 600; }
+.badge-completed { background: #d1fae5; color: #065f46; padding: 2px 8px; border-radius: 6px; font-size: 11px; font-weight: 600; }

@@ -1,0 +1,17 @@
+{
+  "name": "CSN Centro de Evaluación",
+  "short_name": "CSN Eval",
+  "description": "Plataforma de evaluación psicométrica — Carnes Selectas Nayarit",
+  "start_url": "/evacandidatos/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#E67E22",
+  "scope": "/evacandidatos/",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ],
+  "categories": ["business", "productivity"],
+  "lang": "es-MX"
+}
